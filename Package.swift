@@ -3,7 +3,7 @@
 // of Swift required to build this package.
 // ----------------------------------------------------
 //
-//  Created by Jesse Squires
+//  Copied by Kuldeep Satav
 //  https://www.jessesquires.com
 //
 //  Documentation
